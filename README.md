@@ -287,7 +287,7 @@ ai-health-report-translator/
 
 ## 🤝 Contributing
 
-Suggestions and bug reports are welcome. Include tests for parsing, classification and AI output changes. Never attach real patient reports or personal medical data to issues or pull requests.
+Suggestions and a bug reports are welcome. Include tests for parsing, classification and AI output changes. Never attach real patient reports or personal medical data to issues or pull requests.
 
 ## 📄 License
 
